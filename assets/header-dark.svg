@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-labelledby="title desc">
+  <title id="title">Open pull request: Raedin Khaled Sakhri into your team</title>
+  <desc id="desc">A header drawn as a pull request. Backend-focused full-stack engineer. Checks passed: Java and Spring Boot, two open-source pull requests merged, M.Sc. in Computer Science completed. Check in progress: M.Sc. in Artificial Intelligence.</desc>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .check { animation: appear .5s ease-out both; }
+    .c2 { animation-delay: .35s; } .c3 { animation-delay: .7s; } .c4 { animation-delay: 1.05s; }
+    .branch { stroke-dasharray: 420; animation: draw 1.8s ease-in-out both; }
+    .spin { transform-box: fill-box; transform-origin: center; animation: spin 2.4s linear infinite; }
+    @keyframes appear { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    @keyframes draw { from { stroke-dashoffset: 420; } to { stroke-dashoffset: 0; } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .check, .branch, .spin { animation: none; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111c2e"/><stop offset="1" stop-color="#0a101c"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#8bb8f8" stroke-opacity=".05"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="338" rx="16" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="338" rx="16" fill="url(#grid)" stroke="#2b3a4f"/>
+
+  <g>
+    <rect x="38" y="32" width="96" height="40" rx="20" fill="#5eead4"/>
+    <text class="sans" x="86" y="59" text-anchor="middle" font-size="21" font-weight="600" fill="#0a101c">Open</text>
+    <text class="mono" x="152" y="61" font-size="25" fill="#b2c4dc">raedin <tspan fill="#5eead4">&#8594;</tspan> your-team</text>
+  </g>
+  <text class="sans" x="38" y="136" font-size="50" font-weight="700" fill="#f0f5fc">Raedin Khaled Sakhri</text>
+  <text class="sans" x="38" y="180" font-size="30" fill="#b2c4dc">Backend-focused full-stack engineer</text>
+
+  <g fill="none" stroke-width="4" stroke-linecap="round">
+    <path d="M640 160H920" stroke="#8bb8f8"/>
+    <path class="branch" d="M668 160C700 160 700 74 736 74H804C846 74 842 160 880 160" stroke="#5eead4"/>
+  </g>
+  <g fill="#111c2e" stroke-width="4">
+    <circle cx="668" cy="160" r="8" stroke="#8bb8f8"/>
+    <circle cx="736" cy="74" r="8" stroke="#5eead4"/>
+    <circle cx="804" cy="74" r="8" stroke="#5eead4"/>
+    <circle cx="880" cy="160" r="11" stroke="#5eead4" stroke-dasharray="5 4"/>
+  </g>
+  <text class="mono" x="770" y="50" text-anchor="middle" font-size="23" fill="#5eead4">raedin</text>
+  <text class="mono" x="774" y="197" text-anchor="middle" font-size="23" fill="#8bb8f8">your-team</text>
+
+  <path d="M38 222H922" stroke="#2b3a4f" stroke-width="1.5"/>
+  <g class="sans" font-size="29" font-weight="500" fill="#f0f5fc">
+    <g class="check"><path d="M42 260l7 7 13-15" fill="none" stroke="#5eead4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="80" y="269">Java and Spring Boot</text></g>
+    <g class="check c2"><path d="M502 260l7 7 13-15" fill="none" stroke="#5eead4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="540" y="269">2 open-source PRs merged</text></g>
+    <g class="check c3"><path d="M42 304l7 7 13-15" fill="none" stroke="#5eead4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="80" y="313">M.Sc. in Computer Science</text></g>
+    <g class="check c4"><circle class="spin" cx="512" cy="304" r="9" fill="none" stroke="#e8bd75" stroke-width="4" stroke-dasharray="38 19" stroke-linecap="round"/><text x="540" y="313">M.Sc. in AI: in progress</text></g>
+  </g>
+</svg>
