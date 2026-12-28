@@ -5,13 +5,13 @@
 
 # Hi, I'm Raedin
 
-I'm a **backend-focused full-stack engineer with a growing interest in AI engineering**, looking for my first full-time engineering role. I wrote this page as a pull request to your team: what I would add, the work behind it, and what is still a draft.
+I'm a **backend-focused full-stack engineer with a growing interest in AI engineering**, looking for my first full-time engineering role. Think of this page as my pull request to your team.
 
 📍 Linz, Austria · open to roles in Austria, Germany, and Bosnia and Herzegovina
 
 [![LinkedIn](https://shieldcn.dev/badge/Let's%20connect-0077b5.svg?font=jetbrains-mono&logo=ri%3ABsLinkedin&statusDot=true)](https://www.linkedin.com/in/raedin-khaled-s-167850232/) [![Hugging Face](https://shieldcn.dev/badge/Research%20models.svg?font=jetbrains-mono&logo=huggingface&brand=huggingface&statusDot=true)](https://huggingface.co/raedinkhaled)
 
-## Description: how I got here
+## About me
 
 After my computer science degrees in Sétif, Algeria, I started a retail business and spent four years importing goods, negotiating with suppliers and selling to customers. Software never left the picture: I kept learning and took on freelance projects alongside the shop. That chapter ended in October 2026, and I'm now ready to put my full working week into engineering, in a team I can learn from and contribute to.
 
@@ -29,7 +29,7 @@ o  next  your team
 *  2020  B.Sc. in Computer Science
 ```
 
-## Diff: tech stack
+## Tech stack
 
 ```diff
 @@ Backend @@
@@ -50,7 +50,7 @@ o  next  your team
 
 **Spoken languages:** Bosnian and Arabic (native), English and French (C1), German (A1, actively learning).
 
-## Files changed: selected work
+## Projects
 
 ### GME, vehicle service platform
 *Freelance development project, ended August 2026 · Spring Boot, Redis, WebSocket, Angular*
@@ -80,7 +80,7 @@ An Arabic site for exploring satellite evidence from the August 2026 wildfires i
 
 The Q&A app itself started from a tutorial. My part is the migration on top, implemented with an AI coding agent under my direction: NextAuth passwordless sign-in in place of Clerk, and server-side identity and ownership checks before any edit or delete. [Live demo](https://casbah-connect.vercel.app/) · [Repository](https://github.com/raedinkhaled/casbahconnect-next)
 
-## Checks: M.Sc. research
+## Master's thesis
 
 My co-authored thesis (2022, graded **18/20**) compared deep learning models for classifying cardiac MRI images. I prepared the dataset of 63,425 images, ran the fine-tuning with Hugging Face Transformers and PyTorch, and wrote two models from scratch in Keras/TensorFlow.
 
@@ -91,12 +91,12 @@ My co-authored thesis (2022, graded **18/20**) compared deep learning models for
 
 *Academic results on one public dataset, without external or patient-level validation. Not for clinical use.*
 
-## Draft: what I'm learning
+## Currently learning
 
 - **M.Sc. in Artificial Intelligence, JKU Linz.** Part-time and mostly by distance learning, so it does not limit my commitment to full-time work. Exams passed include Computer Vision and Machine Learning: Supervised Techniques.
 - **AI engineering.** Online course material on LangChain and LangGraph: retrieval-augmented generation, tool calling and agent loops. I'm also reading [ReAct](https://arxiv.org/abs/2210.03629) and [Chain-of-Thought Prompting](https://arxiv.org/abs/2201.11903) to understand how an agent decides its next step.
 - **Claude Academy badges.** [Building with the Claude API](https://academy.claude.com/verify/5de0ee2f5a85117ad0379a1b74b969cc) · [Claude Code in action](https://academy.claude.com/verify/8a0622be9e72cbca8b5462e27ecd99df)
 
-## Reviewers requested: you
+## Contact
 
-If this looks like a change your team could use, [send me a message on LinkedIn](https://www.linkedin.com/in/raedin-khaled-s-167850232/). Review comments are welcome.
+If you think I could fit your team, [send me a message on LinkedIn](https://www.linkedin.com/in/raedin-khaled-s-167850232/).
