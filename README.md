@@ -7,7 +7,7 @@
 
 I'm a **backend-focused full-stack engineer with a growing interest in AI engineering**, looking for my first full-time engineering role. Think of this page as my pull request to your team.
 
-📍 Linz, Austria · open to roles in Austria, Germany, and Bosnia and Herzegovina
+📍 Linz, Austria · open to roles in Austria, EU, and Bosnia and Herzegovina
 
 [![LinkedIn](https://shieldcn.dev/badge/Let's%20connect-0077b5.svg?font=jetbrains-mono&logo=ri%3ABsLinkedin&statusDot=true)](https://www.linkedin.com/in/raedin-khaled-s-167850232/) [![Hugging Face](https://shieldcn.dev/badge/Research%20models.svg?font=jetbrains-mono&logo=huggingface&brand=huggingface&statusDot=true)](https://huggingface.co/raedinkhaled)
 
