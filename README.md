@@ -9,7 +9,7 @@ I'm a **backend-focused full-stack engineer with a growing interest in AI engine
 
 📍 Linz, Austria · open to roles in Austria, EU, and Bosnia and Herzegovina
 
-[![LinkedIn](https://shieldcn.dev/badge/Let's%20connect-0077b5.svg?font=jetbrains-mono&logo=ri%3ABsLinkedin&statusDot=true)](https://www.linkedin.com/in/raedin-khaled-s-167850232/) [![Hugging Face](https://shieldcn.dev/badge/Research%20models.svg?font=jetbrains-mono&logo=huggingface&brand=huggingface&statusDot=true)](https://huggingface.co/raedinkhaled)
+[![LinkedIn](https://shieldcn.dev/badge/Let's%20connect-0077b5.svg?font=jetbrains-mono&logo=ri%3ABsLinkedin&statusDot=true)](https://www.linkedin.com/in/raedin-khaled-s-167850232/) [![fHugging Face](https://shieldcn.dev/badge/Research%20models.svg?font=jetbrains-mono&logo=huggingface&brand=huggingface&statusDot=true)](https://huggingface.co/raedinkhaled)
 
 ## About me
 
@@ -76,9 +76,9 @@ I'm the sole maintainer. I develop it with AI assistance and make the architectu
 An Arabic site for exploring satellite evidence from the August 2026 wildfires in Jijel, Algeria, through a map, a timeline and a data explorer. [Live site](https://jijel-fires.vercel.app/) · [Repository](https://github.com/raedinkhaled/algeria-fires)
 
 ### Casbah Connect
-*Personal project on a tutorial baseline · Next.js, TypeScript, MongoDB*
+*Personal project for educational purposes · Next.js, TypeScript, MongoDB*
 
-The Q&A app itself started from a tutorial. My part is the migration on top, implemented with an AI coding agent under my direction: NextAuth passwordless sign-in in place of Clerk, and server-side identity and ownership checks before any edit or delete. [Live demo](https://casbah-connect.vercel.app/) · [Repository](https://github.com/raedinkhaled/casbahconnect-next)
+[Live demo](https://casbah-connect.vercel.app/) · [Repository](https://github.com/raedinkhaled/casbahconnect-next)
 
 ## Master's thesis
 
