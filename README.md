@@ -1,8 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="An open pull request: Raedin Khaled Sakhri, backend-focused full-stack engineer, into your team. Passed: Java and Spring Boot, 2 open-source PRs merged, M.Sc. in Computer Science completed. In progress: M.Sc. in AI.">
-</picture>
-
 # Hi, I'm Raedin
 
 I'm a **backend-focused full-stack engineer with a growing interest in AI engineering**, looking for my first full-time engineering role. Think of this page as my pull request to your team.
